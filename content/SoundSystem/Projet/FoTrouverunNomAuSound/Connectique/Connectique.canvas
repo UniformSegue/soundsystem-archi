@@ -1,0 +1,42 @@
+{
+	"nodes":[
+		{
+			"id":"ae2fc55b9e288333",
+			"type":"text",
+			"text":"Connectique",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-120,
+			"y":-220,
+			"width":160,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"312cc3058e969517",
+			"type":"text",
+			"text":"Cuvettes SpeakON (2 trous)",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-340,
+			"y":40,
+			"width":240,
+			"height":60,
+			"color":"2"
+		}
+	],
+	"edges":[
+		{
+			"id":"11f970c1407815be",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"ae2fc55b9e288333",
+			"fromSide":"bottom",
+			"toNode":"312cc3058e969517",
+			"toSide":"top",
+			"color":"2"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

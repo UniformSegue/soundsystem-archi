@@ -1,0 +1,2 @@
+[link](https://www.leroymerlin.fr/produits/520-pieces-set-de-vis-m5-boulons-vis-et-ecrous-vis-boulons-et-ecrous-vis-a-tete-cylindrique-a-six-pans-creux-en-acier-inoxydable-vis-boulon-79235604.html)
+![[Pasted image 20261202165607.png|423]]
